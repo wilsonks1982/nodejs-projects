@@ -1,0 +1,30 @@
+[
+  {
+    "uid": "a3c515e1",
+    "account": "RZAD100001",
+    "name": "RZAD100001",
+    "pin": 2026,
+    "role": "Admin"
+  },
+  {
+    "uid": "73feb4df",
+    "account": "RZMA100001",
+    "name": "RZMA100001",
+    "pin": 1234,
+    "role": "Manager"
+  },
+  {
+    "uid": "431d73e1",
+    "account": "RZA1000001",
+    "name": "RZA1000001",
+    "pin": 2222,
+    "role": "Attendant"
+  },
+  {
+    "uid": "73b8d008",
+    "account": "RZA1000002",
+    "name": "RZA1000002",
+    "pin": 2222,
+    "role": "Attendant"
+  }
+]
